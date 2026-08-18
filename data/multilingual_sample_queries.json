@@ -1,0 +1,17 @@
+[
+  {"language": "en", "query": "I run a textile business in Tamil Nadu. What government support can I get?"},
+  {"language": "ta", "query": "என் சிறு தொழிலுக்கு என்ன அரசு திட்டங்கள் கிடைக்கும்?"},
+  {"language": "hi", "query": "मेरे छोटे व्यवसाय के लिए कौन सी सरकारी योजनाएं उपलब्ध हैं?"},
+  {"language": "en", "query": "What compliances are due this month?"},
+  {"language": "ta", "query": "இந்த மாதம் என்ன இணக்கத் தேவைகள் உள்ளன?"},
+  {"language": "en", "query": "What documents do I need to register my business under Udyam?"},
+  {"language": "hi", "query": "उद्यम के तहत अपना व्यवसाय पंजीकृत करने के लिए मुझे किन दस्तावेजों की आवश्यकता है?"},
+  {"language": "en", "query": "Explain this government notice in simple language."},
+  {"language": "ta", "query": "இந்த அறிவிப்பை எளிமையாக விளக்கவும்."},
+  {"language": "te", "query": "నా చిన్న వ్యాపారానికి ఏ ప్రభుత్వ పథకాలు అందుబాటులో ఉన్నాయి?"},
+  {"language": "en", "query": "Am I eligible for PMEGP subsidy?"},
+  {"language": "en", "query": "What happens if I miss a GST filing deadline?"},
+  {"language": "kn", "query": "ನನ್ನ ವ್ಯವಹಾರಕ್ಕೆ ಯಾವ ಪರವಾನಗಿಗಳು ಬೇಕು?"},
+  {"language": "bn", "query": "আমার ব্যবসার জন্য কোন সরকারি লাইসেন্স প্রয়োজন?"},
+  {"language": "mr", "query": "माझ्या व्यवसायासाठी कोणती सरकारी नोंदणी आवश्यक आहे?"}
+]

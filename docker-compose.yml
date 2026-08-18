@@ -1,0 +1,39 @@
+version: "3.9"
+
+# Docker is OPTIONAL for SevaSathi AI - local install via start.bat / start.sh is
+# simpler for most judges/developers. This is provided for completeness.
+#
+# Note: Ollama itself is best run natively on the host (for GPU access), so this
+# compose file expects OLLAMA_BASE_URL to point at your host's Ollama instance.
+# On Docker Desktop (Windows/Mac) use: http://host.docker.internal:11434
+
+services:
+  backend:
+    build:
+      context: ./backend
+    ports:
+      - "8000:8000"
+    environment:
+      - OLLAMA_BASE_URL=http://host.docker.internal:11434
+      - MODEL_NAME=qwen2.5:7b
+      - DATABASE_URL=sqlite:////app/data_store/sevasathi.db
+      - CHROMA_PATH=/app/data_store/chroma
+      - CORS_ORIGINS=http://localhost:5173,http://localhost:3000
+    volumes:
+      - backend_data:/app/data_store
+      - ./data:/app/../data:ro
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+
+  frontend:
+    build:
+      context: ./frontend
+    ports:
+      - "5173:5173"
+    environment:
+      - VITE_API_BASE=http://localhost:8000
+    depends_on:
+      - backend
+
+volumes:
+  backend_data:
